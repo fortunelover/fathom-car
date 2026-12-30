@@ -1,0 +1,21 @@
+# 机密与数据面不进库
+data/config.json
+data/plugin-config.json
+data/items.json
+data/references.json
+data/guazi-pages.json
+data/vehicle-source-cases.json
+data/*.sqlite3
+data/*.sqlite3-*
+data/covers/
+data/media/
+data/xhs-*.dpapi*
+data/*.tmp
+*.log
+node_modules/
+dist/
+__pycache__/
+
+data/series-media/
+data/series-reviews/
+data/series-supplement/

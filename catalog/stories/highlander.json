@@ -1,0 +1,302 @@
+{
+  "id": "highlander",
+  "brand": "Toyota",
+  "model": "Highlander / Kluger",
+  "name": "丰田 汉兰达",
+  "code": "XU50",
+  "subtitle": "第三代 · 广汽丰田",
+  "from": 2015,
+  "to": 2021,
+  "intro": "带家人去看汉兰达，先让大家按平时的座位坐好，再把行李放进去。这一代有五座和七座，也有两驱和四驱。到 2021 年，新一代双擎已上市，第三代 2.0T 仍在卖。读懂年款、发动机和座位数，才知道该拿哪两台车比。",
+  "photos": [
+    {
+      "src": "/atlas/highlander/front.jpg",
+      "label": "前侧视角",
+      "alt": "广汽丰田汉兰达 XU50",
+      "credit": "User3204 · CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2016_GAC-Toyota_Highlander_(facelift,_front).jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "variants": [
+    {
+      "id": "2t",
+      "name": "2.0T",
+      "engine": "8AR-FTS",
+      "layout": "直列四缸涡轮增压",
+      "displacement": "2.0 L",
+      "years": "2015–2021",
+      "specYear": 2018,
+      "ps": 220,
+      "torque": 350,
+      "gearbox": "6AT",
+      "zeroTo100": null,
+      "headline": "同为七座，配置差距藏在尾门和方向盘上",
+      "description": "2.0T 从入门五座一直覆盖到四驱至尊。看中期改款的七座车，可以先从豪华版看起，核对驾驶辅助按键，再决定是否需要尊贵版的电动尾门和大屏。车机能后装，确认版本还要看原厂配置。",
+      "trims": [
+        {
+          "year": 2015,
+          "name": "两驱精英版 5座",
+          "priceWan": 23.98,
+          "note": "首发车系中唯一的五座版。经常带大件行李、很少坐满五人，可以从这款开始看。",
+          "sources": [
+            "list",
+            "guide"
+          ]
+        },
+        {
+          "year": 2015,
+          "name": "两驱精英版 7座",
+          "priceWan": 24.88,
+          "note": "首发时增加第三排要多花 0.9 万元。看车时可以把第三排竖起，试试剩下的空间能否放进常用的婴儿车。",
+          "sources": [
+            "list",
+            "guide"
+          ]
+        },
+        {
+          "year": 2015,
+          "name": "四驱精英版 7座",
+          "priceWan": 25.88,
+          "note": "比同年七座两驱精英多出四驱系统，指导价高 1 万元。若只为七座，另有两驱可选。",
+          "sources": [
+            "list"
+          ]
+        },
+        {
+          "year": 2015,
+          "name": "两驱豪华版 7座",
+          "priceWan": 28.48,
+          "note": "原厂有智能钥匙和一键启动，适合在意便利配置又不想再加价选四驱的家庭。",
+          "sources": [
+            "list",
+            "detail"
+          ]
+        },
+        {
+          "year": 2018,
+          "name": "四驱豪华版 7座",
+          "priceWan": 29.98,
+          "note": "中期改款把智行安全套装带到豪华版。问清自适应巡航、车道偏离警示的使用状况。",
+          "sources": [
+            "facelift",
+            "equip"
+          ]
+        },
+        {
+          "year": 2018,
+          "name": "四驱尊贵版 7座",
+          "priceWan": 30.98,
+          "note": "比四驱豪华版多 1 万元，新添电动尾门和 10.1 英寸中控屏，尾门玻璃也可以单独开启。",
+          "sources": [
+            "facelift",
+            "equip"
+          ]
+        }
+      ],
+      "sources": [
+        "guide",
+        "facelift",
+        "equip"
+      ]
+    },
+    {
+      "id": "35v6",
+      "name": "3.5L V6",
+      "engine": "2GR-FE",
+      "layout": "V 型六缸自然吸气",
+      "displacement": "3.5 L",
+      "years": "2015–2017",
+      "specYear": 2015,
+      "ps": 273,
+      "torque": null,
+      "gearbox": "6AT",
+      "zeroTo100": null,
+      "headline": "买六缸，先确认是哪一代的变速箱",
+      "description": "国产第三代沿用了上代的 3.5 升 V6，却把变速箱从五挡换成了六挡。首发四款均为四驱七座。同期上市稿与配置报道对峰值扭矩的记载不同，分别是 335 和 337 N·m，暂留空。",
+      "trims": [
+        {
+          "year": 2015,
+          "name": "四驱精英版 7座",
+          "priceWan": 32.28,
+          "note": "首发时最便宜的 V6，原价低于 2.0T 四驱至尊版。选六缸也要单独核对舒适配置。",
+          "sources": [
+            "list"
+          ]
+        },
+        {
+          "year": 2015,
+          "name": "四驱豪华版 7座",
+          "priceWan": 37.98,
+          "note": "带智能钥匙和一键启动。与豪华导航版相差 0.8 万元，如今两车的中控屏都可能已更换。",
+          "sources": [
+            "detail",
+            "list"
+          ]
+        },
+        {
+          "year": 2015,
+          "name": "四驱至尊版 7座",
+          "priceWan": 42.28,
+          "note": "首发顶配带自适应巡航、自动防眩目内后视镜和氛围灯。验车时可以逐项查看。",
+          "sources": [
+            "launch",
+            "detail",
+            "list"
+          ]
+        }
+      ],
+      "sources": [
+        "launch",
+        "detail",
+        "list",
+        "facelift"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "label": "2015.03",
+      "title": "第三代在国内上市",
+      "body": "3 月 20 日，广汽丰田推出 12 款车型。从 23.98 万元的前驱五座到 42.28 万元的四驱 V6，动力、座位数和配置分别影响定价。",
+      "sources": [
+        "launch",
+        "guide"
+      ]
+    },
+    {
+      "label": "2018.03",
+      "title": "中期改款，新增尊贵版",
+      "body": "八款新车都采用 2.0T 与六挡自动变速箱。车头有三种格栅样式，车内则增加了新的大屏和驾驶辅助选项，具体随配置变化。",
+      "sources": [
+        "facelift",
+        "equip"
+      ]
+    },
+    {
+      "label": "2021.06",
+      "title": "双擎登场，两代同堂",
+      "body": "第四代以 2022 款身份上市。老一代 2021 款 2.0T 四驱七座继续销售，车商口中的“21 年车”需要再核对年款和动力。",
+      "sources": [
+        "cross",
+        "later"
+      ]
+    },
+    {
+      "label": "2022.08",
+      "title": "同样写着 2.0T，已经换代",
+      "body": "第四代增加了 380T 燃油版。二手车源带有 380T 字样时，应转去第四代对比，避免把不同代际的车放在一起算价格。",
+      "sources": [
+        "later"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "label": "媒体选车",
+      "title": "让第三排乘客参与决定",
+      "body": "汽车之家的购车手册肯定了这一代的乘坐空间与舒适性，推荐 2.0T 豪华版。实际试坐时，先按日常坐姿固定前两排，再让家人进出第三排，体验和单人在展厅调座椅会有差异。",
+      "sources": [
+        "guide"
+      ]
+    },
+    {
+      "label": "车主记录",
+      "title": "长途和市区要分开看",
+      "body": "一位 2015 款 2.0T 车主在长途回程按加油量算出了约 6.8 L/100 km，市区记录却能接近 16 L/100 km。两地有海拔差，这个个例更适合说明路况影响，无法代表全体车主。",
+      "sources": [
+        "owner"
+      ]
+    }
+  ],
+  "ownership": [
+    {
+      "label": "安全气囊",
+      "title": "早期车查传感器点检记录",
+      "body": "2018 年的公告涉及部分车辆的气囊加速度传感器。请经销商按车架号查点检记录，确认问题批次是否完成更换。",
+      "sources": [
+        "airbag"
+      ]
+    },
+    {
+      "label": "燃油系统",
+      "title": "高压泵和低压泵分开查",
+      "body": "低压油泵涉及叶轮变形，高压油泵另有召回。拿到“换过油泵”的工单，先看零件名称，再按车架号核对两项进度。发现燃油气味或渗漏，应停止用车并联系经销商。",
+      "sources": [
+        "low",
+        "high"
+      ]
+    },
+    {
+      "label": "发动机控制",
+      "title": "核实冷启动相关召回",
+      "body": "2023 年的公告涉及 2018 年 10 月 13 日至 2021 年 3 月 31 日间生产的部分汉兰达，原因与喷油控制程序有关。请核对生产日期及经销商维修记录，单次冷启动正常也应查车架号。",
+      "sources": [
+        "ecu"
+      ]
+    },
+    {
+      "label": "家庭用车",
+      "title": "确认座位数和尾门状态",
+      "body": "查看行驶证的核定载人数。七座车逐排试折叠和复位，配有电动尾门的车再试开关、单独开启尾窗，确认常用功能能正常工作。",
+      "sources": [
+        "list",
+        "equip"
+      ]
+    }
+  ],
+  "sources": {
+    "launch": {
+      "label": "汽车之家 · 2015 上市",
+      "url": "https://www.autohome.com.cn/news/201503/864732.html"
+    },
+    "list": {
+      "label": "汽车之家 · 2015 配置表",
+      "url": "https://car.autohome.com.cn/config/spec/22048.html"
+    },
+    "detail": {
+      "label": "汽车之家 · 发动机与配置",
+      "url": "https://www.autohome.com.cn/news/201503/864510.html"
+    },
+    "guide": {
+      "label": "汽车之家 · 首发购车手册",
+      "url": "https://www.autohome.com.cn/advice/201503/864656.html"
+    },
+    "facelift": {
+      "label": "汽车之家 · 2018 改款",
+      "url": "https://www.autohome.com.cn/news/201803/913729.html"
+    },
+    "equip": {
+      "label": "汽车之家 · 2018 配置差异",
+      "url": "https://www.autohome.com.cn/news/201803/913533.html"
+    },
+    "cross": {
+      "label": "汽车之家 · 2021 年市场回顾",
+      "url": "https://www.autohome.com.cn/news/202112/1229011.html"
+    },
+    "later": {
+      "label": "汽车之家 · 第四代 380T",
+      "url": "https://www.autohome.com.cn/news/202208/1257812.html"
+    },
+    "owner": {
+      "label": "汽车之家论坛 · 车主用油记录",
+      "url": "https://club.autohome.com.cn/bbs/thread/d11468d998543650/65242436-1.html"
+    },
+    "airbag": {
+      "label": "缺陷产品管理中心 · 气囊传感器",
+      "url": "https://www.samrdprc.org.cn/qczh/qczhgg1/201802/t20180202_74525.html"
+    },
+    "low": {
+      "label": "广汽丰田 · 低压燃油泵",
+      "url": "https://www.gac-toyota.com.cn/sublayouts/Common/NewsDetail.aspx?id=1ccbbccd-2cfe-43fa-afff-1a63ab1f737b"
+    },
+    "high": {
+      "label": "市场监管总局 · 高压燃油泵",
+      "url": "https://www.samr.gov.cn/zw/zh/art/2024/art_f3a720adeeac48818b6028b3a20dc670.html"
+    },
+    "ecu": {
+      "label": "市场监管总局 · 喷油控制程序",
+      "url": "https://www.samr.gov.cn/zw/zh/art/2023/art_a95956c836514a2e8411e73963b3caf6.html"
+    }
+  }
+}

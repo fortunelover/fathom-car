@@ -1,0 +1,293 @@
+{
+  "id": "g29",
+  "brand": "BMW",
+  "model": "Z4",
+  "name": "BMW Z4",
+  "code": "G29",
+  "subtitle": "第三代 · 双座后驱 · 电动软顶",
+  "from": 2019,
+  "to": 2026,
+  "intro": "从 E89 换到 G29，最容易察觉的变化在头顶。折叠硬顶换成了织物软篷，打开后，车尾还能留出完整的行李空间。国内买家还要做另一道选择题。两款 25i 的动力完全相同，多花的钱买到了什么？要是一定想要直六，就得往 M40i 看了。",
+  "photos": [
+    {
+      "src": "/atlas/g29/front.jpg",
+      "label": "前侧视角",
+      "alt": "宝马 Z4 G29 M40i",
+      "credit": "Vauxford · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2019_BMW_Z4_M40i_Front.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "variants": [
+    {
+      "id": "25i",
+      "name": "sDrive25i",
+      "engine": "B48",
+      "layout": "直列四缸涡轮增压",
+      "displacement": "2.0 L",
+      "years": "2019–2025",
+      "specYear": 2023,
+      "ps": 197,
+      "torque": 320,
+      "gearbox": "8AT",
+      "zeroTo100": 6.7,
+      "headline": "2023 款曜夜贵了 3 万元，先看卡钳和轮圈",
+      "description": "两台 25i 的峰值扭矩都从 1,450 转开始，官方零百成绩也一样。按宝马中国改款初期的配置表，曜夜多了 M 高性能卡钳和网格纹铝饰板。看二手车时把轮圈、制动和内饰放在一起核实，单看一套黑色轮圈很难确认原厂版本。",
+      "trims": [
+        {
+          "year": 2019,
+          "name": "M 运动套装",
+          "priceWan": 48.88,
+          "note": "上市时就有 M 运动套件、运动座椅和第七代 iDrive。抬头显示可选装，现场看投影是否可用。",
+          "sources": [
+            "launch"
+          ]
+        },
+        {
+          "year": 2019,
+          "name": "M 运动曜夜套装",
+          "priceWan": 50.88,
+          "note": "和同期入门版相差 2 万元，同为 197 马力四缸。认准当年的配置单，后期改款的选装表有自己的生产月份限制。",
+          "sources": [
+            "launch",
+            "spec"
+          ]
+        },
+        {
+          "year": 2023,
+          "name": "M 运动套装",
+          "priceWan": 49.39,
+          "note": "改款初期标配双色 19 英寸 799M 轮圈、换挡拨片与可变运动型转向，主驾有座椅记忆。",
+          "sources": [
+            "lci",
+            "spec"
+          ]
+        },
+        {
+          "year": 2023,
+          "name": "M 运动曜夜套装",
+          "priceWan": 52.39,
+          "note": "标配 M 高性能卡钳，黑色 772M 轮圈另选。2023 年 7 月起生产的车，前排加热和电动腰撑仍需查选装记录。",
+          "sources": [
+            "lci",
+            "spec",
+            "later"
+          ]
+        }
+      ],
+      "sources": [
+        "spec",
+        "lci",
+        "engine4"
+      ]
+    },
+    {
+      "id": "m40i",
+      "name": "M40i",
+      "engine": "B58",
+      "layout": "直列六缸涡轮增压",
+      "displacement": "3.0 L",
+      "years": "2019–2025",
+      "specYear": 2023,
+      "ps": 340,
+      "torque": 500,
+      "gearbox": "8AT",
+      "zeroTo100": 4.5,
+      "headline": "除了多两缸，后桥也有区别",
+      "description": "国内改款的 M40i 在 1,600 转就能给出 500 牛·米。与 25i 曜夜对照，M 运动型差速器和自适应悬架值得单独核实。若车主已换成绞牙避振，先问原厂减振器是否还在，再决定怎么给这套配置估值。",
+      "trims": [
+        {
+          "year": 2019,
+          "name": "M 运动性能版",
+          "priceWan": 63.38,
+          "note": "首发车有自适应 M 运动悬架、电子控制的 M 运动型差速器，以及带远近光自动切换的 LED 随动大灯。",
+          "sources": [
+            "launch",
+            "shanghai"
+          ]
+        },
+        {
+          "year": 2022,
+          "name": "M 运动性能版",
+          "priceWan": 62.98,
+          "note": "改款前的 340 马力直六配 8 挡自动，官方零百 4.5 秒。和下一年款对照，动力数字没有变化。",
+          "sources": [
+            "year22",
+            "lci"
+          ]
+        },
+        {
+          "year": 2023,
+          "name": "M 运动性能版",
+          "priceWan": 64.09,
+          "note": "首批改款车的双色 800M 轮圈、前排加热和电动腰撑均在标配表中。M 50 周年标识只覆盖部分生产月份。",
+          "sources": [
+            "lci",
+            "spec"
+          ]
+        }
+      ],
+      "sources": [
+        "spec",
+        "lci",
+        "engine6"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "label": "2018",
+      "title": "第三代换回软顶",
+      "body": "上一代 E89 的金属折叠顶让位给电动织物软篷。宝马发布资料给出的开启时间约为 10 秒，轴距比上一代短了 26 毫米。",
+      "sources": [
+        "roof",
+        "testJP",
+        "final"
+      ]
+    },
+    {
+      "label": "2019.04",
+      "title": "上海车展公布三档售价",
+      "body": "4 月 16 日，宝马在上海车展公布国内售价。两款四缸挂 sDrive25i 尾标，六缸则叫 M40i。海外文章常见的 20i、30i 需要按销售地区另查。",
+      "sources": [
+        "launch",
+        "final"
+      ]
+    },
+    {
+      "label": "2023.02",
+      "title": "蜂窝格栅与新的前包围",
+      "body": "国内改款在 2 月 14 日上市，格栅内部与前包围都变了。25i 和 M40i 沿用 197 马力和 340 马力的组合，前脸更新不代表动力升级。",
+      "sources": [
+        "lci",
+        "launch"
+      ]
+    },
+    {
+      "label": "2023.07",
+      "title": "同一年款也要分批次查配置",
+      "body": "宝马中国后续手册将适用范围划在 2023 年 7 月及以后生产的车。对照实车时先找生产铭牌，再选对应的配置表，上牌月份不能替代生产月份。",
+      "sources": [
+        "spec",
+        "later"
+      ]
+    },
+    {
+      "label": "2025.11",
+      "title": "海外公布 Final Edition",
+      "body": "宝马在全球发布收官版本，公告将停产时间定在 2026 年 3 月。美国公告列出手动与自动两种选择。这里的国内配置和指导价只覆盖已核实的中规车款。",
+      "sources": [
+        "final",
+        "usa"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "label": "德国测试 · 汽车之家",
+      "title": "同一台 M40i，为什么没跑进 4.5 秒？",
+      "body": "编辑在德国测得 4.91 秒，观察到起步时后轮一直在打滑。公路上更让他们印象深刻的是转向与悬架的柔和感。这次成绩只代表当天的路面和轮胎状态。",
+      "sources": [
+        "testDE"
+      ]
+    },
+    {
+      "label": "日本试驾 · webCG",
+      "title": "周末带两个人的行李，先试着开篷装箱",
+      "body": "河村康彦在试驾八挡自动 M40i 时，特别欣赏车身的扎实感和较柔韧的行驶质感。他也注意到，开篷后行李厢容量依旧，座椅后方还有储物网。车身比上一代宽了，在窄车位里最好亲自试试开门。",
+      "sources": [
+        "testJP"
+      ]
+    }
+  ],
+  "ownership": [
+    {
+      "label": "车顶",
+      "title": "把开篷和关篷各看一个完整循环",
+      "body": "请卖家在车旁留足空间，按随车手册演示。观察两侧动作是否协调、闭合后车窗与胶条能否贴合，再查篷布折线及座椅后方有没有异常磨损或水痕。约 10 秒是新车资料中的开启时间，单凭秒表无法判定车况。",
+      "sources": [
+        "roof",
+        "testJP"
+      ]
+    },
+    {
+      "label": "外观",
+      "title": "带周年标就一定是特别版吗？",
+      "body": "宝马中国的改款手册注明，2022 年 11 月至 2023 年 2 月生产的 M40i 配有 M 50 周年标识，2023 年 3 月起取消。先对生产月和出厂清单，再评估卖家的限量说法。",
+      "sources": [
+        "spec"
+      ]
+    },
+    {
+      "label": "底盘",
+      "title": "请卖家列出换过的悬架和轮圈",
+      "body": "改款 25i 曜夜也有 M 卡钳。识别 M40i 时要核对发动机和后桥配置，若悬架动过，向卖家索取零件清单、维修记录和定位单，请独立维修店检查是否有故障提示。",
+      "sources": [
+        "spec",
+        "lci"
+      ]
+    },
+    {
+      "label": "座舱",
+      "title": "把加热和腰撑列进试车清单",
+      "body": "按 2023 年 7 月起生产批次的中国手册，25i 两款都可另选前排加热与电动腰撑，M40i 则已标配。两边座椅都试一遍，原车选装和后装改造分开记录。",
+      "sources": [
+        "later"
+      ]
+    }
+  ],
+  "sources": {
+    "launch": {
+      "label": "太平洋汽车 · 2019 上海上市资料",
+      "url": "https://m.pcauto.com.cn/x/1593/15935062.html"
+    },
+    "shanghai": {
+      "label": "人民网 · 上海车展",
+      "url": "https://auto.people.com.cn/n1/2019/0417/c1005-31034702.html"
+    },
+    "year22": {
+      "label": "汽车之家 · 2022 款 M40i",
+      "url": "https://car.autohome.com.cn/config/spec/54735.html"
+    },
+    "lci": {
+      "label": "汽车之家 · 2023 款上市",
+      "url": "https://www.autohome.com.cn/news/202302/1277665.html"
+    },
+    "spec": {
+      "label": "宝马中国 · 改款首批配置表",
+      "url": "https://www.bmw.com.cn/content/dam/bmw/marketCN/common/all-models/z4/roadster/2023/20230207/G29_23Q1.pdf.asset.1676277045108.pdf"
+    },
+    "later": {
+      "label": "宝马中国 · 2023 年 7 月起配置表",
+      "url": "https://www.bmw.com.cn/content/dam/bmw/marketCN/bmw_com_cn/specsheet/G29.pdf.asset.1744026296394.pdf"
+    },
+    "engine4": {
+      "label": "汽车之家 · 25i 发动机资料",
+      "url": "https://car.autohome.com.cn/config/spec/61598.html"
+    },
+    "engine6": {
+      "label": "懂车帝 · 中规车参数对照",
+      "url": "https://www.dongchedi.com/auto/params-carIds-x-132"
+    },
+    "roof": {
+      "label": "BMW · 2018 技术资料",
+      "url": "https://www.press.bmwgroup.com/spain/article/attachment/T0285132ES/414727"
+    },
+    "testDE": {
+      "label": "汽车之家 · 德国实测",
+      "url": "https://www.autohome.com.cn/advice/202002/970472.html"
+    },
+    "testJP": {
+      "label": "webCG · 河村康彦试驾",
+      "url": "https://www.webcg.net/articles/-/40758"
+    },
+    "final": {
+      "label": "BMW · 全球收官公告",
+      "url": "https://newsroom.bmwgroup.com/global/the-bmw-z4-final-edition-an-exclusive-take-on-the-iconic-roadster"
+    },
+    "usa": {
+      "label": "BMW · 美国收官版",
+      "url": "https://newsroom.bmwgroup.com/americas/the-bmw-z4-final-edition"
+    }
+  }
+}

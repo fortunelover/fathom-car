@@ -1,0 +1,640 @@
+{
+  "id": "e89",
+  "brand": "BMW",
+  "model": "Z4",
+  "name": "BMW Z4",
+  "code": "E89",
+  "subtitle": "第二代 · 双座后驱 · 折叠硬顶",
+  "from": 2009,
+  "to": 2016,
+  "defaultVariant": "30i",
+  "specMarket": "欧洲自动挡",
+  "intro": "长车头、贴近后轴的双座，还有一副能收进行李厢的铝制硬顶。从首发的三款直六到后来的 35is 和四缸涡轮车型，E89 一共有七种动力版本。挑一台 Z4，可以从你想听到的发动机声开始。",
+  "photos": [
+    {
+      "src": "/atlas/e89/e89-9178.jpg",
+      "alt": "橙色宝马 Z4 E89 敞篷行驶在山路上，左前方视角",
+      "label": "山路",
+      "credit": "© BMW Group · P90109178",
+      "url": "https://mediapool.bmwgroup.com/download/edown/pressclub/publicq?actEvent=scaleBig&attachment=1&dokNo=P90109178&quality=90&square=0"
+    },
+    {
+      "src": "/atlas/e89/e89-9170.jpg",
+      "alt": "中期改款 Z4 的双肾格栅、灯环与前保险杠",
+      "label": "车头",
+      "credit": "© BMW Group · P90109170",
+      "url": "https://mediapool.bmwgroup.com/download/edown/pressclub/publicq?actEvent=scaleBig&attachment=1&dokNo=P90109170&quality=90&square=0"
+    },
+    {
+      "src": "/atlas/e89/e89-9173.jpg",
+      "alt": "中期改款 Z4 的黑色双座、橙色饰带及门板",
+      "label": "座舱",
+      "credit": "© BMW Group · P90109173",
+      "url": "https://mediapool.bmwgroup.com/download/edown/pressclub/publicq?actEvent=scaleBig&attachment=1&dokNo=P90109173&quality=90&square=0"
+    },
+    {
+      "src": "/atlas/e89/e89-9438.jpg",
+      "alt": "橙色 Z4 驶向牧场弯道，车顶收起",
+      "label": "车尾",
+      "credit": "© BMW Group · P90109438",
+      "url": "https://mediapool.bmwgroup.com/download/edown/pressclub/publicq?actEvent=scaleBig&attachment=1&dokNo=P90109438&quality=90&square=0"
+    }
+  ],
+  "variants": [
+    {
+      "id": "23i",
+      "engine": "N52",
+      "displacement": "2.5 L",
+      "layout": "自然吸气直六",
+      "years": "2009–2011",
+      "specYear": 2009,
+      "ps": 204,
+      "torque": 250,
+      "gearbox": "6AT",
+      "zeroTo100": 7.3,
+      "headline": "入门的 23i，也有六个气缸",
+      "description": "23i 的实际排量是 2,497 毫升。它和 30i 同属 N52 家族，国内首发时两款都搭配 6 挡自动变速箱。选车时如果最在意自然吸气直六的声音，23i 也值得试一趟。",
+      "trims": [
+        {
+          "year": 2009,
+          "name": "sDrive23i 领先型",
+          "priceWan": 58.9,
+          "note": "首发三款中排量最小的一款，配 6 挡自动变速箱。",
+          "sources": [
+            "ref13",
+            "ref2"
+          ]
+        },
+        {
+          "year": 2011,
+          "name": "sDrive23i 烈焰限量版",
+          "priceWan": 61.28,
+          "note": "国内限量 120 台。沙漠黄车漆、黄色缝线与 17 英寸轮圈。",
+          "sources": [
+            "ref13",
+            "ref14"
+          ]
+        }
+      ],
+      "sources": [
+        "ref1",
+        "ref2",
+        "ref3"
+      ],
+      "name": "sDrive23i"
+    },
+    {
+      "id": "30i",
+      "engine": "N52",
+      "displacement": "3.0 L",
+      "layout": "自然吸气直六",
+      "years": "2009–2011",
+      "specYear": 2009,
+      "ps": 258,
+      "torque": 310,
+      "gearbox": "6AT",
+      "zeroTo100": 6.1,
+      "headline": "同样写着 30i，先看座椅，再看年款",
+      "description": "国内 2009 款锋尚型配运动座椅，2010 款领先型的配置表里这一项为空缺。两车新车指导价相差 6.2 万元。看二手车时，可以先对照座椅实拍，再用原厂配置单确认版本。",
+      "trims": [
+        {
+          "year": 2009,
+          "name": "sDrive30i 锋尚型",
+          "priceWan": 73.8,
+          "note": "运动座椅、前排双座电动调节和方向盘换挡拨片。",
+          "sources": [
+            "ref13",
+            "ref4"
+          ]
+        },
+        {
+          "year": 2010,
+          "name": "sDrive30i 领先型",
+          "priceWan": 67.6,
+          "note": "保留 3.0 升直六和 6 挡自动变速箱，配置表未列装运动座椅。",
+          "sources": [
+            "ref13",
+            "ref15",
+            "ref5"
+          ]
+        }
+      ],
+      "sources": [
+        "ref1",
+        "ref4",
+        "ref5",
+        "ref3"
+      ],
+      "name": "sDrive30i"
+    },
+    {
+      "id": "35i",
+      "engine": "N54",
+      "displacement": "3.0 L",
+      "layout": "双涡轮直六",
+      "years": "2009–2016",
+      "specYear": 2009,
+      "ps": 306,
+      "torque": 400,
+      "gearbox": "7DCT",
+      "zeroTo100": 5.1,
+      "headline": "同为 3.0 升，35i 在低转速就能发力",
+      "description": "与 30i 相比，35i 多了两颗涡轮，峰值扭矩从 310 增至 400 N·m，1,300 转起即可输出。国内首发车型配 7 挡双离合，后来还推出过十周年版。",
+      "trims": [
+        {
+          "year": 2009,
+          "name": "sDrive35i 锋尚型",
+          "priceWan": 83.8,
+          "note": "首批引进的三款中，只有 35i 配双涡轮直六和 7 挡双离合。",
+          "sources": [
+            "ref13",
+            "ref2"
+          ]
+        },
+        {
+          "year": 2010,
+          "name": "sDrive35i 豪华型",
+          "priceWan": 78.8,
+          "note": "新增豪华型，最大功率 225 kW，官方零百加速 5.1 秒。",
+          "sources": [
+            "ref13",
+            "ref15"
+          ]
+        },
+        {
+          "year": 2012,
+          "name": "sDrive35i 豪华型",
+          "priceWan": 78.8,
+          "note": "与 35is 同列 3.0T 车款，需按出厂版本区分。",
+          "sources": [
+            "ref13",
+            "ref16"
+          ]
+        },
+        {
+          "year": 2012,
+          "name": "sDrive35i 十周年版",
+          "priceWan": 80.8,
+          "note": "19 英寸 V 式轮圈，座椅与门板使用 Merino 真皮。",
+          "sources": [
+            "ref13",
+            "ref6"
+          ]
+        },
+        {
+          "year": 2013,
+          "name": "sDrive35i 豪华型",
+          "priceWan": 79.9,
+          "note": "改款后沿用豪华型名称，新增 LED 灯眉与镀铬侧转向灯。",
+          "sources": [
+            "ref13",
+            "ref17"
+          ]
+        }
+      ],
+      "sources": [
+        "ref1",
+        "ref2",
+        "ref6",
+        "ref3"
+      ],
+      "name": "sDrive35i"
+    },
+    {
+      "id": "35is",
+      "engine": "N54",
+      "displacement": "3.0 L",
+      "layout": "双涡轮直六",
+      "years": "2010–2016",
+      "specYear": 2010,
+      "ps": 340,
+      "torque": 450,
+      "gearbox": "7DCT",
+      "zeroTo100": 4.8,
+      "headline": "多一个 s，变化也在底盘上",
+      "description": "35is 原厂标配自适应 M 悬架和 M 运动套件，短时超增压可把扭矩从 450 提到 500 N·m。同期其他版本也能选装 M 套件，判断真伪还要查出厂型号和原厂功率。",
+      "trims": [
+        {
+          "year": 2011,
+          "name": "sDrive35is",
+          "priceWan": 90.6,
+          "note": "2010 年底在广州车展上市，国内车款目录列为 2011 款。",
+          "sources": [
+            "ref13",
+            "ref8"
+          ]
+        },
+        {
+          "year": 2011,
+          "name": "sDrive35is 烈焰极致版",
+          "priceWan": 92.8,
+          "note": "沙漠黄车漆，配 19 英寸 M 轮圈。同期 23i 烈焰限量版也用这一车色。",
+          "sources": [
+            "ref13",
+            "ref18",
+            "ref14"
+          ]
+        },
+        {
+          "year": 2012,
+          "name": "sDrive35is",
+          "priceWan": 90.6,
+          "note": "改款前的高功率直六，配 7 挡双离合。",
+          "sources": [
+            "ref13",
+            "ref16"
+          ]
+        },
+        {
+          "year": 2013,
+          "name": "sDrive35is",
+          "priceWan": 90.9,
+          "note": "国内改款阵容中的顶配，保留 250 kW 双涡轮直六。",
+          "sources": [
+            "ref13",
+            "ref17",
+            "ref7"
+          ]
+        }
+      ],
+      "sources": [
+        "ref7",
+        "ref8",
+        "ref3"
+      ],
+      "name": "sDrive35is"
+    },
+    {
+      "id": "20i",
+      "engine": "N20",
+      "displacement": "2.0 L",
+      "layout": "涡轮增压直四",
+      "years": "2011–2016",
+      "specYear": 2013,
+      "ps": 184,
+      "torque": 270,
+      "gearbox": "8AT",
+      "zeroTo100": 6.9,
+      "headline": "两个加速成绩，分别对应哪一年？",
+      "description": "欧洲自动挡 20i 的官方零百成绩，2011 年为 7.2 秒，2013 年为 6.9 秒。宝马在改款说明中提到了变速箱调校的变化。对照车源时，先确认生产年份、市场和变速箱。",
+      "trims": [
+        {
+          "year": 2012,
+          "name": "sDrive20i 领先型",
+          "priceWan": 57.8,
+          "note": "2.0 升四缸涡轮配 8 挡自动变速箱，国内参数表列零百 7.2 秒。",
+          "sources": [
+            "ref13",
+            "ref16"
+          ]
+        },
+        {
+          "year": 2012,
+          "name": "sDrive20i 十周年版",
+          "priceWan": 59.8,
+          "note": "18 英寸 V 式轮圈，Merino 真皮搭配木饰，与 35i 十周年版合计限量 210 台。",
+          "sources": [
+            "ref13",
+            "ref6"
+          ]
+        },
+        {
+          "year": 2013,
+          "name": "sDrive20i 领先型",
+          "priceWan": 58.3,
+          "note": "国内改款阵容的入门版，保留 8 挡自动变速箱。",
+          "sources": [
+            "ref13",
+            "ref17"
+          ]
+        }
+      ],
+      "sources": [
+        "ref9",
+        "ref10",
+        "ref11",
+        "ref3"
+      ],
+      "name": "sDrive20i"
+    },
+    {
+      "id": "28i",
+      "engine": "N20",
+      "displacement": "2.0 L",
+      "layout": "涡轮增压直四",
+      "years": "2011–2016",
+      "specYear": 2013,
+      "ps": 245,
+      "torque": 350,
+      "gearbox": "8AT",
+      "zeroTo100": 5.5,
+      "headline": "两款领先型，差别藏在功率栏",
+      "description": "20i、28i 在国内都叫领先型，都是 2.0 升四缸。按 2013 年欧洲规格，28i 高出 61 PS 和 80 N·m。遇到只写“2.0T 领先型”的车源，先向车商确认完整型号。",
+      "trims": [
+        {
+          "year": 2012,
+          "name": "sDrive28i 领先型",
+          "priceWan": 66.9,
+          "note": "国内配置表列 8 挡自动变速箱，零百 5.7 秒。",
+          "sources": [
+            "ref13",
+            "ref16"
+          ]
+        },
+        {
+          "year": 2013,
+          "name": "sDrive28i 领先型",
+          "priceWan": 67.1,
+          "note": "改款当年国内指导价比 20i 领先型高 8.8 万元。",
+          "sources": [
+            "ref13",
+            "ref12"
+          ]
+        }
+      ],
+      "sources": [
+        "ref10",
+        "ref12",
+        "ref3"
+      ],
+      "name": "sDrive28i"
+    },
+    {
+      "id": "18i",
+      "engine": "N20",
+      "displacement": "2.0 L",
+      "layout": "涡轮增压直四",
+      "years": "2013–2016",
+      "specYear": 2013,
+      "ps": 156,
+      "torque": 240,
+      "gearbox": "8AT",
+      "zeroTo100": 8.1,
+      "headline": "欧洲的 18i，同样是两升排量",
+      "description": "欧洲市场在中期改款时加入 18i，标配 6 挡手动，可选 8 挡自动。中国大陆同期公布的四款车从 20i 起步。本档案暂未查到 18i 在国内的官方指导价。",
+      "trims": [],
+      "sources": [
+        "ref11",
+        "ref10",
+        "ref12",
+        "ref3"
+      ],
+      "name": "sDrive18i"
+    }
+  ],
+  "history": [
+    {
+      "label": "2008",
+      "title": "车顶折成两片，座椅靠近后轴",
+      "body": "第二代 Z4 在雷根斯堡投产。宝马首次为旗下双座敞篷跑车装上可折叠硬顶，铝制顶篷收在座舱后方，车头依旧修长。",
+      "sources": [
+        "ref19",
+        "ref1"
+      ]
+    },
+    {
+      "label": "2009",
+      "title": "三款直六登陆中国",
+      "body": "6 月，23i 领先型、30i 锋尚型和 35i 锋尚型一同上市。前两款搭载自然吸气发动机，35i 则把双涡轮直六与 7 挡双离合带进了 Z4。",
+      "sources": [
+        "ref2",
+        "ref1"
+      ]
+    },
+    {
+      "label": "2010",
+      "title": "35is 亮相，30i 多了一种选择",
+      "body": "5 月国内增加 30i 领先型和 35i 豪华型。到年底，广州车展迎来 35is 和沙漠黄的烈焰极致版，两款均采用 250 kW 的直六发动机。",
+      "sources": [
+        "ref15",
+        "ref8",
+        "ref18"
+      ]
+    },
+    {
+      "label": "2011",
+      "title": "自然吸气直六与四缸涡轮交班",
+      "body": "欧洲市场推出 20i 和 28i，接替 23i 和 30i。国内这一年还引进了 120 台 23i 烈焰限量版，沿用 35is 烈焰极致版的沙漠黄。",
+      "sources": [
+        "ref9",
+        "ref3",
+        "ref14"
+      ]
+    },
+    {
+      "label": "2012",
+      "title": "纪念 Z4 问世十周年",
+      "body": "宝马在中国推出合计 210 台纪念版。20i 配 18 英寸轮圈，35i 配 19 英寸轮圈，两款都能在门板、仪表台和运动座椅上见到 Merino 真皮。",
+      "sources": [
+        "ref6"
+      ]
+    },
+    {
+      "label": "2013",
+      "title": "改款的线索藏在灯眉和侧翼子板上",
+      "body": "新灯眉、LED 灯环与镀铬侧转向灯是这一轮改款的识别点。欧洲新增 18i，中国大陆公布的四款车则为 20i、28i、35i 和 35is。",
+      "sources": [
+        "ref11",
+        "ref17",
+        "ref12"
+      ]
+    },
+    {
+      "label": "2016",
+      "title": "最后一批 E89 驶出雷根斯堡",
+      "body": "宝马工厂记录显示，E89 从 2008 年到 2016 年共生产 116,163 台。工厂从投产那年起算，国内车款目录则从 2009 款开始。",
+      "sources": [
+        "ref19",
+        "ref13"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "label": "媒体试驾",
+      "title": "为什么有人更愿意选 30i？",
+      "body": "Carbuyer 的编辑偏爱自然吸气直六的声浪，在他们看来，30i 本身的动力就很合适。Auto Express 也倾向于 30i，理由是更高性能版本的日常开销更大。",
+      "sources": [
+        "ref20",
+        "ref21"
+      ]
+    },
+    {
+      "label": "道路体验",
+      "title": "巡航与弯道，两种取舍",
+      "body": "Auto Express 认可硬顶带来的静谧感，也觉得普通版在弯中的响应不及同代 Boxster。M 运动悬架让车身更紧绷，代价是路面起伏更直接地传进座舱。",
+      "sources": [
+        "ref21"
+      ]
+    },
+    {
+      "label": "国内实测",
+      "title": "锋尚型的 6.1 秒与 6.7 秒",
+      "body": "汽车之家测试 2009 款 30i 锋尚型时，记录的零百加速是 6.7 秒，同页列出的官方成绩为 6.1 秒。两项数据分别描述当次实测和厂家标称性能。",
+      "sources": [
+        "ref4",
+        "ref1"
+      ]
+    },
+    {
+      "label": "车主口碑",
+      "title": "两位 20i 车主的日常",
+      "body": "同为 2012 款领先型，一位车主满意低转加速和储物空间，提到颠簸路上的顶篷和屏幕异响。另一位喜欢转向的准确性，却在长途驾驶时感到腰部支撑不足。这两则体验适合作为试车线索，无法推算故障率。",
+      "sources": [
+        "ref22",
+        "ref23"
+      ]
+    }
+  ],
+  "ownership": [
+    {
+      "label": "年款与身份",
+      "title": "30i 也可能是四缸车",
+      "body": "E89 的 30i 是 3.0 升自然吸气直六，下一代 G29 的欧洲版 30i 换成了 2.0 升涡轮四缸，同样标称 258 PS。看车时将车架号对应的出厂资料与上牌日期分开核对。",
+      "sources": [
+        "ref1",
+        "ref24"
+      ]
+    },
+    {
+      "label": "折叠硬顶",
+      "title": "带上周末出行的行李",
+      "body": "关篷时行李厢有 310 升，开篷后剩 180 升。请车主完整演示一次开合，留意动作是否连贯、内饰有无油渍。等顶篷收好，再试试能否放下两个人的旅行包。",
+      "sources": [
+        "ref1",
+        "ref21"
+      ]
+    },
+    {
+      "label": "底盘检查",
+      "title": "看轮圈，也看后胎内侧",
+      "body": "英国年检资料分析提示，后胎内侧磨损容易被忽略。验车时可请技师举升检查轮胎内肩、弹簧和减振器。若装了 19 英寸十辐轮圈，再检查有无裂纹或漏气。",
+      "sources": [
+        "ref25",
+        "ref21"
+      ]
+    },
+    {
+      "label": "车机选装",
+      "title": "能接电话，也能放音乐吗？",
+      "body": "英国历年配置资料中，蓝牙通话与音乐串流曾分开提供。看车时用自己的手机分别试一次通话和音乐播放，再核对原厂选装与后期加装记录。",
+      "sources": [
+        "ref26"
+      ]
+    },
+    {
+      "label": "动力与养护",
+      "title": "记录试车表现，核对维修单",
+      "body": "问清车辆是否刷过程序，有无喷油器等部件的更换记录。试驾中如有熄火或运转不稳，先请技师排查原因，再决定是否把相应整备费用计入预算。",
+      "sources": [
+        "ref21"
+      ]
+    }
+  ],
+  "sources": {
+    "ref1": {
+      "label": "BMW · 首发技术资料",
+      "url": "https://newsroom.bmwgroup.com/emea/de-at/pressemappe-der-neue-bmw-z4"
+    },
+    "ref2": {
+      "label": "宝马中国 · 首批三款",
+      "url": "https://newsroom.bmwgroup.com/apac/zh-chs/XinYiDaibmw-z4ChangPengPaoCheDengLuZhongGuoDaLuShiChang/"
+    },
+    "ref3": {
+      "label": "Definitive Z4 · 发动机与年份",
+      "url": "https://definitivez4.com/library/e89-engines/"
+    },
+    "ref4": {
+      "label": "汽车之家 · 30i 锋尚型实测",
+      "url": "https://www.autohome.com.cn/drive/200908/67979-8.html"
+    },
+    "ref5": {
+      "label": "汽车之家 · 30i 领先型配置",
+      "url": "https://car.autohome.com.cn/config/spec/7770.html"
+    },
+    "ref6": {
+      "label": "汽车之家 · 十周年纪念版",
+      "url": "https://www.autohome.com.cn/news/201209/390313.html"
+    },
+    "ref7": {
+      "label": "BMW · 35is 技术资料",
+      "url": "https://newsroom.bmwgroup.com/global/the-top-performer-in-the-roadster-range-the-bmw-z4-sdrive35is"
+    },
+    "ref8": {
+      "label": "汽车之家 · 35is 广州车展上市",
+      "url": "https://www.autohome.com.cn/news/201012/161735.html"
+    },
+    "ref9": {
+      "label": "BMW · 2011 年 9 月规格表",
+      "url": "https://newsroom.bmwgroup.com/global/specifications-bmw-z4-092011"
+    },
+    "ref10": {
+      "label": "BMW · 2013 年 3 月规格表",
+      "url": "https://newsroom.bmwgroup.com/global/de/technische-daten-des-bmw-z4-gueltig-ab-maerz-2013"
+    },
+    "ref11": {
+      "label": "BMW · 中期改款",
+      "url": "https://newsroom.bmwgroup.com/global/de/roadster-mit-charakter-und-sportlichkeit-der-neue-bmw-z4"
+    },
+    "ref12": {
+      "label": "新浪汽车 · 2013 年上市价",
+      "url": "https://auto.sina.com.cn/car/2013-07-30/16471198742.shtml"
+    },
+    "ref13": {
+      "label": "汽车之家 · 历年车款",
+      "url": "https://www.autohome.com.cn/161/sale.html"
+    },
+    "ref14": {
+      "label": "宝马中国 · 23i 烈焰限量版",
+      "url": "https://newsroom.bmwgroup.com/apac/zh-chs/bmw-z4-sdrive23iLieYanXianLiangBanQingQingShangShi/"
+    },
+    "ref15": {
+      "label": "宝马中国 · 2010 年新增车款",
+      "url": "https://newsroom.bmwgroup.com/apac/zh-chs/bmw-z4-sdrive35iHaoHuaXingHesdrive30iLingXianXingKaiShiXiaoShou/"
+    },
+    "ref16": {
+      "label": "汽车之家 · 2012 款配置",
+      "url": "https://car.autohome.com.cn/config/series/161-3109.html"
+    },
+    "ref17": {
+      "label": "汽车之家 · 中国市场改款",
+      "url": "https://www.autohome.com.cn/news/201307/573849.html"
+    },
+    "ref18": {
+      "label": "汽车之家 · 35is 烈焰极致版",
+      "url": "https://www.autohome.com.cn/news/201107/222322.html"
+    },
+    "ref19": {
+      "label": "BMW · 雷根斯堡工厂记录",
+      "url": "https://newsroom.bmwgroup.com/global/de/bmw-group-werk-regensburg-produziert-neunmillionstes-automobil"
+    },
+    "ref20": {
+      "label": "Carbuyer · 选购指南",
+      "url": "https://www.carbuyer.co.uk/tips-and-advice/161950/used-bmw-z4-buying-guide-2009-2016-mk2"
+    },
+    "ref21": {
+      "label": "Auto Express · 二手车评测",
+      "url": "https://www.autoexpress.co.uk/bmw/z4/95722/used-bmw-z4-mk2-2009-2016-review-and-buyers-guide"
+    },
+    "ref22": {
+      "label": "汽车之家 · 20i 车主体验一",
+      "url": "https://k.autohome.com.cn/detail/view_0183h8jsa968rkjd1q74000000.html"
+    },
+    "ref23": {
+      "label": "汽车之家 · 20i 车主体验二",
+      "url": "https://k.autohome.com.cn/detail/view_018w6jet4z6grk2c1k6c000000.html"
+    },
+    "ref24": {
+      "label": "BMW · 第三代 Z4",
+      "url": "https://newsroom.bmwgroup.com/emea/the-all-new-bmw-z4/"
+    },
+    "ref25": {
+      "label": "Definitive Z4 · 英国年检记录分析",
+      "url": "https://definitivez4.com/library/e89-mot-census/"
+    },
+    "ref26": {
+      "label": "Definitive Z4 · 蓝牙配置",
+      "url": "https://definitivez4.com/library/e89-bluetooth-three-versions/"
+    }
+  }
+}

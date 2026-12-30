@@ -1,0 +1,282 @@
+{
+  "id": "x5",
+  "brand": "BMW",
+  "model": "X5",
+  "code": "F15",
+  "name": "BMW X5",
+  "subtitle": "第三代 · 进口中大型 SUV",
+  "from": 2014,
+  "to": 2018,
+  "intro": "在这一代 X5 上，35i 是直列六缸，28i 和可外接充电的 40e 都用两升四缸。确认动力之后还要分清年份，同样的价格在相邻两年可能对应不同的配置名。",
+  "photos": [
+    {
+      "src": "/atlas/x5/front.jpg",
+      "label": "前侧视角",
+      "alt": "宝马 X5 F15",
+      "credit": "Luc106 · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:BMW-X5-F15_Front.JPG"
+    }
+  ],
+  "sources": {
+    "launch": {
+      "label": "汽车之家 · 2014 年上市资料",
+      "url": "https://www.autohome.com.cn/news/201402/726367-3.html?pvareaid=3311700"
+    },
+    "four": {
+      "label": "汽车之家 · 28i 与 35i 对比实测",
+      "url": "https://www.autohome.com.cn/drive/201508/878489.html"
+    },
+    "two": {
+      "label": "汽车之家 · 2015 款 28i",
+      "url": "https://car.autohome.com.cn/config/spec/23679.html"
+    },
+    "six": {
+      "label": "汽车之家 · 2014 款 35i 领先型",
+      "url": "https://car.autohome.com.cn/config/spec/18238.html"
+    },
+    "elec": {
+      "label": "汽车之家 · 上海车展 40e 首发",
+      "url": "https://www.autohome.com.cn/news/201504/865914.html"
+    },
+    "hy": {
+      "label": "汽车之家 · 2016 款 40e 配置",
+      "url": "https://car.autohome.com.cn/config/spec/21998.html"
+    },
+    "y17": {
+      "label": "汽车之家 · 2017 款上市",
+      "url": "https://www.autohome.com.cn/news/201610/894713.html"
+    },
+    "y18": {
+      "label": "汽车之家 · 2018 款上市",
+      "url": "https://www.autohome.com.cn/news/201801/911750.html"
+    },
+    "new": {
+      "label": "汽车之家 · 换代上市",
+      "url": "https://www.autohome.com.cn/news/201812/926500.html"
+    }
+  },
+  "variants": [
+    {
+      "id": "35i",
+      "name": "xDrive35i",
+      "engine": "3.0T",
+      "layout": "涡轮增压直六",
+      "displacement": "3.0 L",
+      "years": "2014–2018",
+      "specYear": 2014,
+      "ps": 306,
+      "torque": 400,
+      "gearbox": "8AT",
+      "zeroTo100": null,
+      "headline": "35i 的直六之外，还有配置名的变化",
+      "description": "二手挂牌常把具体年款写得很简略。2017 款有领先型和豪华型，2018 款调整了这两个版本。先找车架号对应的配置单，再对照运动套件。",
+      "trims": [
+        {
+          "year": 2017,
+          "name": "典雅型",
+          "priceWan": 83.8,
+          "note": "当年新增多功能运动型真皮方向盘。",
+          "sources": [
+            "y17"
+          ]
+        },
+        {
+          "year": 2017,
+          "name": "领先型",
+          "priceWan": 91.8,
+          "note": "比典雅型高 8 万元，这一年增加了换挡拨片。",
+          "sources": [
+            "y17"
+          ]
+        },
+        {
+          "year": 2018,
+          "name": "典雅型",
+          "priceWan": 83.8,
+          "note": "当年 35i 的价格起点，与同期 X6 28i 的指导价相同，注意分清车型。",
+          "sources": [
+            "y18"
+          ]
+        },
+        {
+          "year": 2018,
+          "name": "M运动型",
+          "priceWan": 91.8,
+          "note": "和上一年的领先型定价相同，名称与配置口径已经变化。",
+          "sources": [
+            "y18"
+          ]
+        },
+        {
+          "year": 2018,
+          "name": "M运动豪华型",
+          "priceWan": 95.8,
+          "note": "比 M 运动型贵 4 万元。改过包围的车应核对原厂选装信息。",
+          "sources": [
+            "y18"
+          ]
+        }
+      ],
+      "sources": [
+        "four",
+        "six",
+        "y17",
+        "y18"
+      ]
+    },
+    {
+      "id": "28i",
+      "name": "xDrive28i",
+      "engine": "N20",
+      "layout": "涡轮增压直四",
+      "displacement": "2.0 L",
+      "years": "2015–2018",
+      "specYear": 2015,
+      "ps": 245,
+      "torque": 350,
+      "gearbox": "8AT",
+      "zeroTo100": null,
+      "headline": "用日常路线试两升四缸",
+      "description": "低速跟车时的响应和满载加速时的余量，值得分别体验。测试车用的是 2.0T 四缸高功率版本，同期的 35i 用六缸。",
+      "trims": [
+        {
+          "year": 2017,
+          "name": "xDrive28i",
+          "priceWan": 75.8,
+          "note": "该年增配运动型真皮方向盘，风格套件还有轮圈搭配差异。",
+          "sources": [
+            "y17"
+          ]
+        },
+        {
+          "year": 2018,
+          "name": "xDrive28i",
+          "priceWan": 75.8,
+          "note": "当年燃油 X5 的入门版，与同期 35i 典雅型相差 8 万元。",
+          "sources": [
+            "y18"
+          ]
+        }
+      ],
+      "sources": [
+        "four",
+        "two",
+        "y17",
+        "y18"
+      ]
+    },
+    {
+      "id": "40e",
+      "name": "xDrive40e",
+      "engine": "插电混动",
+      "layout": "四缸与电机 · 系统功率",
+      "displacement": "2.0 L",
+      "years": "2016–2017",
+      "specYear": 2016,
+      "ps": 313,
+      "torque": null,
+      "gearbox": "8AT",
+      "zeroTo100": 6.8,
+      "headline": "插混的 313 PS 是系统功率",
+      "description": "这套系统有一台 2.0T 发动机和电动机。只看发动机那一栏会低估整套系统的输出。看二手车还应确认家里是否方便充电。",
+      "trims": [
+        {
+          "year": 2016,
+          "name": "xDrive40e",
+          "priceWan": 92.8,
+          "note": "原厂可选 M 运动套件包。只凭方向盘或包围不能确认出厂选装。",
+          "sources": [
+            "hy"
+          ]
+        }
+      ],
+      "sources": [
+        "hy",
+        "elec"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "label": "2014",
+      "title": "第三代进入中国市场",
+      "body": "早期阵容中的 35i 为直列六缸，先确定车身代号，避免将上一代的同名动力混入。",
+      "sources": [
+        "launch",
+        "six"
+      ]
+    },
+    {
+      "label": "2015",
+      "title": "四缸与插混进入视野",
+      "body": "2.0T 的 28i 已有国内年款记录，上海车展还展出了可外接充电的 40e。",
+      "sources": [
+        "two",
+        "elec"
+      ]
+    },
+    {
+      "label": "2017",
+      "title": "外观风格与装备更新",
+      "body": "车顶行李架、格栅和轮圈的组合有变化，车内增加了照明配置。",
+      "sources": [
+        "y17"
+      ]
+    },
+    {
+      "label": "2018",
+      "title": "同一年里既有改款也有换代",
+      "body": "年初 F15 调整车型组合，年底新一代上市。上牌时间本身不能说明世代。",
+      "sources": [
+        "y18",
+        "new"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "label": "对比试驾",
+      "title": "账面功率差距和主观加速感分开看",
+      "body": "汽车之家对 28i 与 35i 做过轮上功率比较，两台实测车之间的差值小于标称功率之差。不同测试条件可能影响结果，不能据此给所有二手车重算功率。",
+      "sources": [
+        "four"
+      ]
+    },
+    {
+      "label": "选车观察",
+      "title": "一副方向盘能说明多少？",
+      "body": "2017 款的部分车型增加了运动型方向盘，另一些增加换挡拨片。看内饰照片时，可以用这两件东西追问车主是否有原厂清单或改装发票。",
+      "sources": [
+        "y17"
+      ]
+    }
+  ],
+  "ownership": [
+    {
+      "label": "车轮",
+      "title": "查看四个轮胎的实际规格",
+      "body": "有些原厂套件前后配胎不同，先查门框标签和对应配置单，再询价更换。",
+      "sources": [
+        "hy"
+      ]
+    },
+    {
+      "label": "插电版",
+      "title": "试一次充电并看检测单",
+      "body": "约车前请卖家准备随车充电线和电池检测资料。让熟悉该车的技师确认充电及混动系统工作情况。",
+      "sources": [
+        "elec",
+        "hy"
+      ]
+    },
+    {
+      "label": "车型核验",
+      "title": "确认销售地区与出厂配置",
+      "body": "平行进口车的版本名和中规指导价不一定可比。核对原始票据、车架号和配置记录，再决定应该参考哪一款。",
+      "sources": [
+        "y17",
+        "y18"
+      ]
+    }
+  ]
+}

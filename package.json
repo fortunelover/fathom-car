@@ -1,0 +1,29 @@
+{
+  "name": "fathom-car",
+  "version": "3.0.0",
+  "private": true,
+  "description": "个人二手车决策工作台：多城盯车、SQLite 持久化车库、行情散点、落地算账与验车避坑清单",
+  "scripts": {
+    "start": "node tools/preview.js --open",
+    "dev:server": "node server.js",
+    "dev:web": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "check:stories": "node --test test/knowledge.test.js test/atlas.test.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.4",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

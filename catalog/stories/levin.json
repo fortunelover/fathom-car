@@ -1,0 +1,287 @@
+{
+  "id": "levin",
+  "brand": "Toyota",
+  "model": "Levin",
+  "name": "丰田 雷凌",
+  "code": "E210",
+  "subtitle": "三厢家轿 · 燃油与双擎",
+  "from": 2019,
+  "to": 2023,
+  "intro": "车尾的 185T、1.5L 和双擎，背后是三种日常体验。在同一条通勤路上，先比较走走停停时的油门和刹车，再看二手价差是否值得。这里选取国内 2019 至 2023 年款，后续年款未纳入。",
+  "photos": [
+    {
+      "src": "/atlas/levin/levin.jpg",
+      "label": "雷凌前侧",
+      "alt": "广汽丰田雷凌车身前侧",
+      "credit": "User3204 · CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2022_GAC-Toyota_Levin_(front).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "variants": [
+    {
+      "id": "185t",
+      "name": "185T",
+      "engine": "1.2T",
+      "displacement": "1.2 L",
+      "layout": "涡轮增压直四",
+      "years": "2019–2023",
+      "specYear": 2023,
+      "ps": 116,
+      "torque": 185,
+      "gearbox": "CVT",
+      "zeroTo100": null,
+      "headline": "车尾的 185，指向扭矩",
+      "description": "185T 的排量只有 1.2 升。2023 款保留这套四缸涡轮动力，豪华和运动两款的发动机规格相同。挑车时可以把外观差异、手机连接和轮胎成本分开算。",
+      "trims": [
+        {
+          "year": 2022,
+          "name": "185T 豪华版",
+          "priceWan": 12.98,
+          "note": "这一年还有科技版。核对原车配置时，别把后装屏幕当成高配的凭据。",
+          "sources": [
+            "y22"
+          ]
+        },
+        {
+          "year": 2022,
+          "name": "185T 运动版",
+          "priceWan": 13.58,
+          "note": "比同期豪华版多 0.60 万元。两款均采用 1.2T 和 CVT。",
+          "sources": [
+            "y22"
+          ]
+        },
+        {
+          "year": 2023,
+          "name": "185T 豪华版",
+          "priceWan": 12.98,
+          "note": "这一年 185T 未列入新增三种手机互联的范围，带手机实际连一次。",
+          "sources": [
+            "y23"
+          ]
+        },
+        {
+          "year": 2023,
+          "name": "185T 运动版",
+          "priceWan": 13.58,
+          "note": "观察前包围两侧的同色处理，再与车辆出厂配置核对。",
+          "sources": [
+            "y23"
+          ]
+        }
+      ],
+      "sources": [
+        "launch",
+        "y22",
+        "y23"
+      ]
+    },
+    {
+      "id": "15l",
+      "name": "1.5L",
+      "engine": "M15C",
+      "displacement": "1.5 L",
+      "layout": "自然吸气直三",
+      "years": "2021–2023",
+      "specYear": 2023,
+      "ps": 121,
+      "torque": 148,
+      "gearbox": "CVT",
+      "zeroTo100": null,
+      "headline": "排量更大，气缸却少一个",
+      "description": "1.5L 是三缸自然吸气。它比 185T 多 5 PS，但少 37 N·m。建议同路试驾，比较怠速振动、低速跟车和上坡补油时的声音。",
+      "trims": [
+        {
+          "year": 2022,
+          "name": "TNGA 1.5L 进取版",
+          "priceWan": 11.38,
+          "note": "当次发布的入门版，注意区分后来新增或改款的同名配置。",
+          "sources": [
+            "y22"
+          ]
+        },
+        {
+          "year": 2022,
+          "name": "TNGA 1.5L 运动版",
+          "priceWan": 13.18,
+          "note": "该年新增的三缸运动版。看到运动外观，先核对排量。",
+          "sources": [
+            "y22"
+          ]
+        },
+        {
+          "year": 2023,
+          "name": "1.5L 运动版",
+          "priceWan": 13.38,
+          "note": "和同年 185T 运动版的指导价只差 0.20 万元，值得把两台排在同一天试。",
+          "sources": [
+            "y23"
+          ]
+        }
+      ],
+      "sources": [
+        "m15",
+        "y22",
+        "y23"
+      ]
+    },
+    {
+      "id": "hev",
+      "name": "1.8H 双擎",
+      "engine": "油电混动",
+      "displacement": "1.8 L",
+      "layout": "四缸混动 · 系统功率",
+      "years": "2019–2023",
+      "specYear": 2023,
+      "ps": 137,
+      "torque": null,
+      "gearbox": "E-CVT",
+      "zeroTo100": null,
+      "headline": "2023 年，双擎更新了电池和电机",
+      "description": "2023 款用上第五代混动系统，电池从镍氢改为三元锂。表中 137 PS 是系统综合功率，不应用于 2022 款。整套系统的扭矩与原厂加速值留空，媒体实测单列在试驾页。",
+      "trims": [
+        {
+          "year": 2022,
+          "name": "双擎 1.8H 领先版",
+          "priceWan": 13.68,
+          "note": "换用第五代系统前的版本，这一年的领先版在双擎进取版之上。",
+          "sources": [
+            "y22",
+            "y23"
+          ]
+        },
+        {
+          "year": 2023,
+          "name": "智能电混双擎 领先版",
+          "priceWan": 13.88,
+          "note": "此次发布的三款双擎里定价最低，已采用第五代系统。",
+          "sources": [
+            "y23"
+          ]
+        },
+        {
+          "year": 2023,
+          "name": "智能电混双擎 运动版",
+          "priceWan": 14.88,
+          "note": "实测车配 225/45 R17 轮胎。试车时可以顺便确认四条轮胎的规格和状态。",
+          "sources": [
+            "y23",
+            "spec"
+          ]
+        }
+      ],
+      "sources": [
+        "launch",
+        "y22",
+        "y23",
+        "spec"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "label": "2019",
+      "title": "换代，先有两条动力线",
+      "body": "5 月，1.2T 和 1.8L 双擎共十款车型上市。老车第一次上牌可能晚很多，先看车辆年款。",
+      "sources": [
+        "launch"
+      ]
+    },
+    {
+      "label": "2021",
+      "title": "三缸 1.5L 加入",
+      "body": "M15C 和模拟十挡的 CVT 组合，把入门价格带到 11.38 万元。",
+      "sources": [
+        "m15"
+      ]
+    },
+    {
+      "label": "2022",
+      "title": "三种动力都有运动版",
+      "body": "1.5L 运动版补齐阵容。当时的十三款车型同时采用两套外形。",
+      "sources": [
+        "y22"
+      ]
+    },
+    {
+      "label": "2023",
+      "title": "双擎换代，燃油车型并行",
+      "body": "第五代混动率先出现在新款雷凌上。同批仍有六款传统汽油车可选。",
+      "sources": [
+        "y23"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "label": "道路体验",
+      "title": "跟车平顺和全力加速，是两件事",
+      "body": "汽车之家的试驾者认为，新双擎低速时的电驱感明显，发动机加入得自然。即使实测成绩变快，主观感受依然偏柔和。",
+      "sources": [
+        "test"
+      ]
+    },
+    {
+      "label": "实测对照",
+      "title": "同一家媒体测出的 9.65 秒",
+      "body": "汽车之家给新旧双擎测得的零百成绩分别是 9.65 秒和 11.28 秒。新车那次油耗测试为 4.07 L/100 km，具体路线与驾驶方式会影响结果。",
+      "sources": [
+        "test"
+      ]
+    }
+  ],
+  "ownership": [
+    {
+      "label": "配置辨认",
+      "title": "屏幕能连上你的手机吗？",
+      "body": "2023 款部分车型升级了手机映射。先确定原车版型，再用自己的手机试导航、通话和播放，尤其留意 185T。",
+      "sources": [
+        "y23"
+      ]
+    },
+    {
+      "label": "试车准备",
+      "title": "把三缸的怠速体验留给自己判断",
+      "body": "厂商为 1.5L 设计了额外的密封和隔音措施。坐进车里分别听冷启动和热车后的声音，区分个人感受与需要检修的异常。",
+      "sources": [
+        "m15"
+      ]
+    },
+    {
+      "label": "混动资料",
+      "title": "按年款查电池，按车架号查维修单",
+      "body": "换代前后电池方案不同。让卖家提供与本车对应的保养记录及检测报告，确认电池维修历史和质保凭证。",
+      "sources": [
+        "y23",
+        "test"
+      ]
+    }
+  ],
+  "sources": {
+    "launch": {
+      "label": "汽车之家 · 2019 换代",
+      "url": "https://www.autohome.com.cn/news/201905/936241.html"
+    },
+    "m15": {
+      "label": "太平洋汽车 · 1.5L 到店",
+      "url": "https://auto.sina.com.cn/newcar/x/2021-01-18/detail-ikftssan7768914.shtml"
+    },
+    "y22": {
+      "label": "太平洋汽车 · 2022 款价格表",
+      "url": "https://www.pcauto.com.cn/nation/2768/27686811.html"
+    },
+    "y23": {
+      "label": "汽车之家 · 2023 新款上市",
+      "url": "https://www.autohome.com.cn/news/202303/1280856.html"
+    },
+    "test": {
+      "label": "汽车之家 · 2023 双擎实测",
+      "url": "https://www.autohome.com.cn/drive/202303/1281284-2.html"
+    },
+    "spec": {
+      "label": "汽车之家 · 双擎运动版配置",
+      "url": "https://www.autohome.com.cn/drive/202303/1281284-4.html"
+    }
+  }
+}
